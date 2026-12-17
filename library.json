@@ -1,0 +1,23 @@
+{
+  "name": "CircuitSolver",
+  "version": "1.0",
+  "description": "A solver lib containing general purpose matricies and fnc for optimal computation!",
+  "keywords": "circuits, math, voltage, current, resistance",
+  "dependencies": "MCUDebugger",
+  "repository":
+  {
+    "type": "git",
+    "url": "https://github.com/Axledude/CircuitSolver.git"
+  },
+  "authors":
+  [
+    {
+      "name": "Axledude",
+      "email": "kamryn.g1708@gmail.com",
+      "url": "N/A"
+    }
+  ],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "*"
+}
